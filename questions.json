@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the three main anomalies that lists as databases bring?",
+    "options": [
+      "1) Update, delete, and insert anomalies",
+      "2) Storage, retrieval, and sorting anomalies",
+      "3) Compression, encryption, and backup anomalies",
+      "4) Indexing, caching, and replication anomalies"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which data model uses a collection of tables to represent data?",
+    "options": [
+      "1) Hierarchical model",
+      "2) Relational model",
+      "3) Network model",
+      "4) Dimensional model"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "What does a DBMS catalog store about a database?",
+    "options": [
+      "1) Actual user data and records",
+      "2) Backup copies of all tables",
+      "3) Metadata like structures and constraints",
+      "4) Historical transaction logs"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "How many user views can exist in the three-schema approach?",
+    "options": [
+      "1) One view only",
+      "2) Two views total",
+      "3) Multiple different views",
+      "4) Unlimited views"
+    ],
+    "answer": 3
+  }
+]

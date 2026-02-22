@@ -1,0 +1,22 @@
+{
+  "bank_id": "local",
+  "bank_name": "Local Questions",
+  "user_id": "af8c1171-7c53-4afa-a406-c36be358d5a5",
+  "user_name": "anishg2112@gmail.com",
+  "score": 0,
+  "total": 4,
+  "percentage": 0,
+  "timestamp": 1771760420.758992,
+  "num_players": 3,
+  "team_name": "khaj",
+  "participant_names": [
+    "anishg2112@gmail.com",
+    "Player 2",
+    "Player 3"
+  ],
+  "participant_ids": [
+    "af8c1171-7c53-4afa-a406-c36be358d5a5",
+    "guest",
+    "guest"
+  ]
+}
